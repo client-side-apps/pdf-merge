@@ -1,0 +1,14 @@
+{
+  "name": "pdf-merge",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A fully client-side web app to merge multiple PDF files into one.",
+  "scripts": {
+    "test": "node test.mjs",
+    "start": "npx serve"
+  },
+  "license": "AGPL-3.0-or-later",
+  "dependencies": {
+    "mupdf": "^0.2.1"
+  }
+}

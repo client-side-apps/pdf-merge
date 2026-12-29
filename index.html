@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>PDF Merge — client-side PDF merger</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Merge multiple PDF files into one directly in your browser. 100% client-side — your PDFs are never uploaded to any server.">
+
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@steren">
+  <meta name="twitter:title" content="Online client-side PDF merger">
+  <meta name="twitter:image" content="https://pdf-merge.client-side.app/icons/title.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Online client-side PDF merger">
+  <meta property="og:description" content="Merge multiple PDF files into one directly in your browser. Files are never uploaded to any server.">
+  <meta property="og:image" content="https://pdf-merge.client-side.app/icons/title.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "author": "Steren Giannini",
+    "name": "Online client-side PDF merger",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "image": "https://pdf-merge.client-side.app/icons/title.png"
+  }
+  </script>
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="dropbox">
+
+  <header>
+    <div class="header-top">
+      <img src="icons/icon.svg" alt="PDF Merge icon" class="icon">
+      <h1>PDF Merge</h1>
+    </div>
+    <p>
+      An online <b>client-side</b> webapp to merge multiple PDF files into one.<br>
+      PDF files are <b>not</b> uploaded to any server, they are merged in your browser.
+    </p>
+  </header>
+
+  <main>
+    <label for="input" id="dropzone" class="dropzone">
+      <input type="file" id="input" class="dropzone-input" accept="application/pdf,.pdf" multiple>
+      <span class="dropzone-cta" id="dropzone-cta-text">Choose PDF files</span>
+      <span class="dropzone-hint" id="dropzone-hint-text">or drag and drop multiple PDFs anywhere on this page</span>
+    </label>
+
+    <div id="alert-banner" class="alert-banner alert-error" role="status" hidden>
+      <span id="alert-text"></span>
+      <button type="button" id="alert-close" class="icon-btn" aria-label="Dismiss message">✕</button>
+    </div>
+
+    <section id="workspace" class="workspace" aria-label="PDF merge workspace" hidden>
+      <div class="toolbar">
+        <span id="summary-text" class="summary-text"></span>
+        <div class="view-tabs" role="tablist" aria-label="View mode">
+          <button type="button" id="tab-files" class="tab-btn" role="tab" aria-selected="true">Files</button>
+          <button type="button" id="tab-pages" class="tab-btn" role="tab" aria-selected="false">Pages</button>
+        </div>
+      </div>
+
+      <ul id="file-list" class="file-list" aria-label="PDF files to merge"></ul>
+      <ul id="page-grid" class="page-grid" aria-label="Individual PDF pages to merge" hidden></ul>
+
+      <div class="merge-panel">
+        <div class="merge-options">
+          <div class="filename-field">
+            <label for="output-filename">Output file:</label>
+            <input type="text" id="output-filename" class="filename-input" value="merged.pdf" spellcheck="false">
+          </div>
+          <label class="checkbox-label">
+            <input type="checkbox" id="add-bookmarks" checked>
+            <span>Add bookmarks for each file</span>
+          </label>
+        </div>
+
+        <div class="merge-buttons">
+          <button type="button" id="merge-btn" class="primary-btn">Merge &amp; Download PDF</button>
+          <button type="button" id="clear-btn" class="secondary-btn">Clear all</button>
+        </div>
+
+        <div id="result-bar" class="result-bar" hidden>
+          <span id="result-summary"></span>
+          <span class="result-links">
+            <a id="preview-merged" target="_blank" rel="noopener">Open preview</a>
+            <a id="download-again">Download again</a>
+          </span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      Pro tip: Install the app for offline use and file handling.<br>
+      Built by <a target="_blank" rel="noopener" href="https://steren.fr">Steren</a> using <a target="_blank" rel="noopener" href="https://github.com/ArtifexSoftware/mupdf.js">mupdf.js</a> (<a href="https://github.com/client-side-apps/pdf-merge">source code</a>).
+    </p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

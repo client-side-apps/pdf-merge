@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Top-left mini PDF page -->
+  <g>
+    <path fill="#fff" stroke="#000" stroke-width="18" stroke-linejoin="round"
+          d="M 42 28 L 178 28 L 222 72 L 222 232 L 42 232 Z"/>
+    <path fill="#fff" stroke="#000" stroke-width="16" stroke-linejoin="bevel"
+          d="M 178 28 L 222 72 L 178 72 Z"/>
+    <rect x="26" y="108" width="168" height="74" rx="4" fill="#c00"/>
+    <text x="110" y="162" fill="#fff" font-family="Arial, Helvetica, sans-serif"
+          font-size="68" font-weight="700" text-anchor="middle">PDF</text>
+  </g>
+
+  <!-- Top-right mini PDF page -->
+  <g>
+    <path fill="#fff" stroke="#000" stroke-width="18" stroke-linejoin="round"
+          d="M 290 28 L 426 28 L 470 72 L 470 232 L 290 232 Z"/>
+    <path fill="#fff" stroke="#000" stroke-width="16" stroke-linejoin="bevel"
+          d="M 426 28 L 470 72 L 426 72 Z"/>
+    <rect x="318" y="108" width="168" height="74" rx="4" fill="#c00"/>
+    <text x="402" y="162" fill="#fff" font-family="Arial, Helvetica, sans-serif"
+          font-size="68" font-weight="700" text-anchor="middle">PDF</text>
+  </g>
+
+  <!-- Merge arrows converging down -->
+  <path fill="none" stroke="#000" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"
+        d="M 132 248 L 132 272 L 256 272 L 380 272 L 380 248 M 256 272 L 256 300"/>
+  <polygon points="256,326 226,288 286,288" fill="#000"/>
+
+  <!-- Bottom merged PDF document -->
+  <g>
+    <path fill="#fff" stroke="#000" stroke-width="20" stroke-linejoin="round"
+          d="M 126 336 L 342 336 L 386 380 L 386 490 L 126 490 Z"/>
+    <path fill="#fff" stroke="#000" stroke-width="18" stroke-linejoin="bevel"
+          d="M 342 336 L 386 380 L 342 380 Z"/>
+    <rect x="96" y="384" width="320" height="86" rx="6" fill="#c00"/>
+    <text x="256" y="447" fill="#fff" font-family="Arial, Helvetica, sans-serif"
+          font-size="82" font-weight="700" text-anchor="middle">PDF</text>
+  </g>
+</svg>
